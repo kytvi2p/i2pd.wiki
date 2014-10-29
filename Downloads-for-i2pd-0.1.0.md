@@ -1,5 +1,10 @@
 Perhaps these will tide you over until official binaries are made available:
 
+Windows
+-------
+
+Windows binaries are not available at this time.
+
 Linux
 -----
 
@@ -7,6 +12,8 @@ Linux
 * [i2pd 0.1.0 (x86)](https://github.com/kytvi2p/i2pd/releases/download/0.1.0/i2pd-0.1.0_i386.tar.xz) [\[GPG signature\]](https://github.com/kytvi2p/i2pd/releases/download/0.1.0/i2pd-0.1.0_i386.tar.xz.asc)
 * [i2pd 0.1.0 (armv6 armhf (RaPi))](https://github.com/kytvi2p/i2pd/releases/download/0.1.0/i2pd-0.1.0-RaspberryPi.tar.xz) [\[GPG signature\]](https://github.com/kytvi2p/i2pd/releases/download/0.1.0/i2pd-0.1.0-RaspberryPi.tar.xz.asc)
 * [i2pd 0.1.0 (source code)](https://github.com/kytvi2p/i2pd/archive/0.1.0.tar.gz)
+
+Packages for [Debian](http://deb.i2p2.no) and [Ubuntu](https://launchpad.net/~i2p-maintainers/+archive/ubuntu/i2p) are also available.
 
 These (unofficial) binaries are signed by I2P [team member](https://geti2p.net/en/about/team) kytv (0x5BF72F42D0952C5A), fingerprint: `BD12 65FD 4954 C40A EBCB  F5D7 5BF7 2F42 D095 2C5A` The resultant binaries are large because they are unstripped and contain debugging symbols. You can strip the binaries yourself after extracting the tarball with the command `strip --strip-unneeded i2p`.
 
