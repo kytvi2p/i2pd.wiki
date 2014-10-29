@@ -15,7 +15,7 @@ Linux
 
 Packages for [Debian](http://deb.i2p2.no) and [Ubuntu](https://launchpad.net/~i2p-maintainers/+archive/ubuntu/i2p) are also available.
 
-These (unofficial) binaries are signed by I2P [team member](https://geti2p.net/en/about/team) kytv (0x5BF72F42D0952C5A), fingerprint: `BD12 65FD 4954 C40A EBCB  F5D7 5BF7 2F42 D095 2C5A` The resultant binaries are large because they are unstripped and contain debugging symbols. You can strip the binaries yourself after extracting the tarball with the command `strip --strip-unneeded i2p`.
+These (unofficial) binaries are signed by I2P [team member](https://geti2p.net/en/about/team) kytv ([[0x5BF72F42D0952C5A|kytv-GPG-key]]), fingerprint: `BD12 65FD 4954 C40A EBCB  F5D7 5BF7 2F42 D095 2C5A` The resultant binaries are large because they are unstripped and contain debugging symbols. You can strip the binaries yourself after extracting the tarball with the command `strip --strip-unneeded i2p`.
 
 The binaries for the Raspberry Pi are already stripped.
 
