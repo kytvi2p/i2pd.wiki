@@ -12,7 +12,7 @@ These (unofficial) binaries are signed by I2P [team member](https://geti2p.net/e
 
 The binaries for the Raspberry Pi are already stripped.
 
-
+**Note**: `i2pd` will attempt to download a hosts.txt file within the I2P network and for various reasons this process can take some time. You can speed this process up by downloading the [hosts.txt](https://github.com/i2p/i2p.i2p/blob/master/installer/resources/hosts.txt) file yourself and saving it to `~/.i2pd` before starting i2pd.
 
 
 
