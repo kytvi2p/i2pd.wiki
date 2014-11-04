@@ -7,7 +7,9 @@ Perhaps these will be of use until official binaries are made available.
 Windows
 -------
 
-Windows binaries are not available at this time.
+* [i2pd 0.2.0-12-gc8a80a4 (x86/x64)](https://github.com/kytvi2p/i2pd/releases/download/0.2.0/setup_i2pd_v0.2.git20140103.c8a80a4.exe) [\[GPG signature\]](https://github.com/kytvi2p/i2pd/releases/download/0.2.0/setup_i2pd_v0.2.git20140103.c8a80a4.exe.asc)
+
+The installer for Windows includes both x64 and x86 binaries.
 
 Linux
 -----
