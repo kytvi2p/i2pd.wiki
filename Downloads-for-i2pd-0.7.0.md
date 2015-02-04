@@ -1,5 +1,5 @@
 **Note**: Unless you want to report a problem with the binaries themselves,
-bugs should be reported in the [upstream issue tracker](https://github.com/PurpleI2P/i2pd/issues). 
+bugs should be reported at the [upstream issue tracker](https://github.com/PurpleI2P/i2pd/issues). 
 
 Windows
 -------
