@@ -3,9 +3,6 @@ bugs should be reported on the [Privacy Solutions Bug
 Tracker](https://track.privacysolutions.no/). You _can_ report them to me but
 chances that I'll be able to help are slim to none.
 
-(*I'm just compiling these unofficial binaries to make it easier for users to
-try this software; I am not a member of the PS organization at this time.*)
-
 Windows
 -------
 
