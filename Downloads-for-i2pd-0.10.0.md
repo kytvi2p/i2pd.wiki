@@ -1,7 +1,6 @@
 **Note**: Unless you want to report a problem with the binaries themselves,
-bugs should be reported on the [Privacy Solutions Bug
-Tracker](https://track.privacysolutions.no/). You _can_ report them to me but
-chances that I'll be able to help are slim to none.
+bugs should be reported on the main repository's [issue tracker](https://github.com/PurpleI2P/i2pd/issues)
+You _can_ try to report them to me but chances that I'll be able to help are slim to none.
 
 Windows
 -------
